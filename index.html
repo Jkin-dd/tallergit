@@ -1,11 +1,69 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-  </head>
-  <body>
-    <h1>Hello, world!</h1>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandos básicos de Git</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        pre {
+            background: #eee;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>📘 Comandos básicos de Git</h1>
+
+    <section>
+        <h2>Configuración inicial</h2>
+        <pre>git config --global user.name "Tu Nombre"
+git config --global user.email "tuemail@example.com"</pre>
+    </section>
+
+    <section>
+        <h2>Crear y clonar repositorios</h2>
+        <pre>git init
+git clone https://github.com/usuario/repositorio.git</pre>
+    </section>
+
+    <section>
+        <h2>Trabajo con archivos</h2>
+        <pre>git status
+git add archivo.txt
+git commit -m "Mensaje del commit"</pre>
+    </section>
+
+    <section>
+        <h2>Ramas</h2>
+        <pre>git branch
+git branch nueva-rama
+git checkout nueva-rama
+git merge otra-rama</pre>
+    </section>
+
+    <section>
+        <h2>Remotos</h2>
+        <pre>git remote -v
+git push origin main
+git pull origin main</pre>
+    </section>
+
+    <footer>
+        <p style="text-align:center;">&copy; 2026 Guía rápida de Git</p>
+    </footer>
+</body>
 </html>
